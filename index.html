@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Focus Timer</title>
+<style>
+body{font-family:Arial;text-align:center;background:#ede9fe;padding:40px}
+main{max-width:400px;margin:auto;background:white;padding:30px;border-radius:15px}
+#time{font-size:65px;margin:25px}
+button{padding:12px 20px;margin:5px;border:0;border-radius:6px;cursor:pointer}
+</style>
+</head>
+<body>
+<main>
+<h1>Focus Timer</h1>
+<div id="time">25:00</div>
+<button onclick="start()">Start</button>
+<button onclick="pause()">Pause</button>
+<button onclick="reset()">Reset</button>
+<p id="status">Ready to focus</p>
+</main>
+<script>
+let remaining=1500,timer=null;
+function render(){
+time.textContent=String(Math.floor(remaining/60)).padStart(2,"0")+":"+
+String(remaining%60).padStart(2,"0");
+}
+function start(){
+if(timer||remaining===0)return;
+status.textContent="Focus session running";
+timer=setInterval(()=>{
+remaining--;render();
+if(remaining<=0){
+pause();status.textContent="Focus session completed!";
+}
+},1000);
+}
+function pause(){
+clearInterval(timer);timer=null;
+if(remaining>0)status.textContent="Timer paused";
+}
+function reset(){
+pause();remaining=1500;render();
+status.textContent="Ready to focus";
+}
+render();
+</script>
+</body>
+</html>
