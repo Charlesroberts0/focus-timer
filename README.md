@@ -4,3 +4,6 @@ Set a timer for your work session and use it to manage your daily activities.
 Set a 25-minute timer for a focused study session.
 ## Project Goals
 Encourage better focus and time management.
+## Key Benefits
+- Improved time awareness
+- Better work organization
