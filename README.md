@@ -7,3 +7,5 @@ Encourage better focus and time management.
 ## Key Benefits
 - Improved time awareness
 - Better work organization
+## Future Improvements
+- Add customizable session durations.
