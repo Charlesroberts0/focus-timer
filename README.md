@@ -9,3 +9,5 @@ Encourage better focus and time management.
 - Better work organization
 ## Future Improvements
 - Add customizable session durations.
+## Usage Tips
+Avoid distractions during focus sessions.
