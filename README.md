@@ -11,3 +11,5 @@ Encourage better focus and time management.
 - Add customizable session durations.
 ## Usage Tips
 Avoid distractions during focus sessions.
+## Testing Checklist
+- [ ] Verify timer start and reset functionality.
